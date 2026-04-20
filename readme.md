@@ -1,4 +1,4 @@
-# DimASTE: Retrieval-Augmented LoRA Fine-Tuning with Qwen2.5-14B
+# SemEval-2026 Task 3 (DimASTE): Retrieval-Augmented LoRA Fine-Tuning with Qwen2.5-14B
 
 This repository contains our system for **SemEval-2026 Task 3 (DimASTE Subtask 2)**, which focuses on extracting sentiment triplets *(Aspect, Opinion, Valence-Arousal)* from multilingual text.
 
